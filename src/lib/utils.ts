@@ -34,7 +34,7 @@ export function getImageProxyUrl(): string | null {
 export function processImageUrl(originalUrl: string): string {
   if (!originalUrl) return originalUrl;
 
-  const proxyUrl = getImageProxyUrl();
+  if (/^https?:\/\/([^/]+\.)?doubanio\.com\//.test(originalUrl)) return originalUrl.replace(/^https?:\/\/([^/]+\.)?doubanio\.com/, 'https://img.doubanio.cmliussss.net'); const proxyUrl = getImageProxyUrl();
   if (!proxyUrl) return originalUrl;
 
   return `${proxyUrl}${encodeURIComponent(originalUrl)}`;
