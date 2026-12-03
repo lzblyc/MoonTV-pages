@@ -17,7 +17,7 @@ export function getImageProxyUrl(): string | null {
   }
 
   const localImageProxy = localStorage.getItem('imageProxyUrl');
-  if (localImageProxy != null) {
+  if (localImageProxy != null && localImageProxy.trim()) {
     return localImageProxy.trim() ? localImageProxy.trim() : null;
   }
 
@@ -55,7 +55,7 @@ export function getDoubanProxyUrl(): string | null {
   }
 
   const localDoubanProxy = localStorage.getItem('doubanProxyUrl');
-  if (localDoubanProxy != null) {
+  if (localDoubanProxy != null && localDoubanProxy.trim()) {
     return localDoubanProxy.trim() ? localDoubanProxy.trim() : null;
   }
 
